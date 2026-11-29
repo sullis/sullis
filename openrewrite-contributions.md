@@ -2,16 +2,16 @@
 
 Merged pull requests authored by [@sullis](https://github.com/sullis) across the [openrewrite](https://github.com/openrewrite) organization.
 
-_Generated 2026-11-27 from the GitHub search API._
+_Generated 2026-11-29 from the GitHub search API._
 
 ## Summary
 
-- **Merged pull requests:** 127
-- **Repositories:** 17
+- **Merged pull requests:** 129
+- **Repositories:** 18
 
 | Repository | Merged PRs |
 |---|---:|
-| [openrewrite/rewrite](#openrewriterewrite) | 27 |
+| [openrewrite/rewrite](#openrewriterewrite) | 28 |
 | [openrewrite/rewrite-testing-frameworks](#openrewriterewrite-testing-frameworks) | 21 |
 | [openrewrite/rewrite-jackson](#openrewriterewrite-jackson) | 19 |
 | [openrewrite/rewrite-migrate-java](#openrewriterewrite-migrate-java) | 14 |
@@ -25,6 +25,7 @@ _Generated 2026-11-27 from the GitHub search API._
 | [openrewrite/rewrite-gradle-plugin](#openrewriterewrite-gradle-plugin) | 1 |
 | [openrewrite/rewrite-java-8](#openrewriterewrite-java-8) | 1 |
 | [openrewrite/rewrite-jenkins](#openrewriterewrite-jenkins) | 1 |
+| [openrewrite/rewrite-migrate-gradle](#openrewriterewrite-migrate-gradle) | 1 |
 | [openrewrite/rewrite-pmd](#openrewriterewrite-pmd) | 1 |
 | [openrewrite/rewrite-recipe-bom](#openrewriterewrite-recipe-bom) | 1 |
 | [openrewrite/rewrite-static-analysis](#openrewriterewrite-static-analysis) | 1 |
@@ -33,6 +34,7 @@ _Generated 2026-11-27 from the GitHub search API._
 
 | Merged | PR | Title |
 |---|---|---|
+| 2026-11-29 | [#10200](https://github.com/openrewrite/rewrite/pull/10200) | Add test for `org.openrewrite.maven.BestPractices` |
 | 2026-10-16 | [#9155](https://github.com/openrewrite/rewrite/pull/9155) | Add Gradle RemoveDuplicateDependencies recipe |
 | 2026-10-16 | [#9083](https://github.com/openrewrite/rewrite/pull/9083) | Gradle: add RemoveExtraProperty recipe |
 | 2026-09-16 | [#8878](https://github.com/openrewrite/rewrite/pull/8878) | Don't apply UsePropertyAssignmentSyntax to version catalog builders |
@@ -222,6 +224,12 @@ _Generated 2026-11-27 from the GitHub search API._
 | Merged | PR | Title |
 |---|---|---|
 | 2023-06-05 | [#3](https://github.com/openrewrite/rewrite-jenkins/pull/3) | cleanup GitHub Actions |
+
+## openrewrite/rewrite-migrate-gradle
+
+| Merged | PR | Title |
+|---|---|---|
+| 2026-11-29 | [#65](https://github.com/openrewrite/rewrite-migrate-gradle/pull/65) | Add RemoveDuplicatePlugins and a whole-build GradleBestPracticesTest |
 
 ## openrewrite/rewrite-pmd
 
