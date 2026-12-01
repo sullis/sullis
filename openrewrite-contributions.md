@@ -2,17 +2,17 @@
 
 Merged pull requests authored by [@sullis](https://github.com/sullis) across the [openrewrite](https://github.com/openrewrite) organization.
 
-_Generated 2026-11-29 from the GitHub search API._
+_Generated 2026-12-01 from the GitHub search API._
 
 ## Summary
 
-- **Merged pull requests:** 129
+- **Merged pull requests:** 132
 - **Repositories:** 18
 
 | Repository | Merged PRs |
 |---|---:|
 | [openrewrite/rewrite](#openrewriterewrite) | 28 |
-| [openrewrite/rewrite-testing-frameworks](#openrewriterewrite-testing-frameworks) | 21 |
+| [openrewrite/rewrite-testing-frameworks](#openrewriterewrite-testing-frameworks) | 23 |
 | [openrewrite/rewrite-jackson](#openrewriterewrite-jackson) | 19 |
 | [openrewrite/rewrite-migrate-java](#openrewriterewrite-migrate-java) | 14 |
 | [openrewrite/rewrite-apache](#openrewriterewrite-apache) | 10 |
@@ -22,10 +22,10 @@ _Generated 2026-11-29 from the GitHub search API._
 | [openrewrite/rewrite-github-actions](#openrewriterewrite-github-actions) | 3 |
 | [openrewrite/rewrite-spring](#openrewriterewrite-spring) | 3 |
 | [openrewrite/rewrite-docs](#openrewriterewrite-docs) | 2 |
+| [openrewrite/rewrite-migrate-gradle](#openrewriterewrite-migrate-gradle) | 2 |
 | [openrewrite/rewrite-gradle-plugin](#openrewriterewrite-gradle-plugin) | 1 |
 | [openrewrite/rewrite-java-8](#openrewriterewrite-java-8) | 1 |
 | [openrewrite/rewrite-jenkins](#openrewriterewrite-jenkins) | 1 |
-| [openrewrite/rewrite-migrate-gradle](#openrewriterewrite-migrate-gradle) | 1 |
 | [openrewrite/rewrite-pmd](#openrewriterewrite-pmd) | 1 |
 | [openrewrite/rewrite-recipe-bom](#openrewriterewrite-recipe-bom) | 1 |
 | [openrewrite/rewrite-static-analysis](#openrewriterewrite-static-analysis) | 1 |
@@ -67,6 +67,8 @@ _Generated 2026-11-29 from the GitHub search API._
 
 | Merged | PR | Title |
 |---|---|---|
+| 2026-12-01 | [#1364](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1364) | Add Mockito StaticImports recipe |
+| 2026-12-01 | [#1362](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1362) | Add AwaitilityUseUntilThrown recipe |
 | 2026-11-26 | [#1354](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1354) | Add AwaitilityBestPractices recipe |
 | 2026-11-26 | [#1353](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1353) | Update WireMock 4 recipe to 4.0.0-beta.44 |
 | 2026-11-17 | [#1259](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1259) | Add recipe to upgrade Gatling 3.x to 3.16 |
@@ -207,6 +209,13 @@ _Generated 2026-11-29 from the GitHub search API._
 | 2024-10-30 | [#314](https://github.com/openrewrite/rewrite-docs/pull/314) | use latest.release |
 | 2022-10-11 | [#93](https://github.com/openrewrite/rewrite-docs/pull/93) | update Gradle plugin examples |
 
+## openrewrite/rewrite-migrate-gradle
+
+| Merged | PR | Title |
+|---|---|---|
+| 2026-12-01 | [#66](https://github.com/openrewrite/rewrite-migrate-gradle/pull/66) | Add FindZipToAndUnzipTo to the Gradle upgrade blockers |
+| 2026-11-29 | [#65](https://github.com/openrewrite/rewrite-migrate-gradle/pull/65) | Add RemoveDuplicatePlugins and a whole-build GradleBestPracticesTest |
+
 ## openrewrite/rewrite-gradle-plugin
 
 | Merged | PR | Title |
@@ -224,12 +233,6 @@ _Generated 2026-11-29 from the GitHub search API._
 | Merged | PR | Title |
 |---|---|---|
 | 2023-06-05 | [#3](https://github.com/openrewrite/rewrite-jenkins/pull/3) | cleanup GitHub Actions |
-
-## openrewrite/rewrite-migrate-gradle
-
-| Merged | PR | Title |
-|---|---|---|
-| 2026-11-29 | [#65](https://github.com/openrewrite/rewrite-migrate-gradle/pull/65) | Add RemoveDuplicatePlugins and a whole-build GradleBestPracticesTest |
 
 ## openrewrite/rewrite-pmd
 
