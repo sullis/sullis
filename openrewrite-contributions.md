@@ -2,25 +2,25 @@
 
 Merged pull requests authored by [@sullis](https://github.com/sullis) across the [openrewrite](https://github.com/openrewrite) organization.
 
-_Generated 2026-12-01 from the GitHub search API._
+_Generated 2026-12-03 from the GitHub search API._
 
 ## Summary
 
-- **Merged pull requests:** 132
+- **Merged pull requests:** 134
 - **Repositories:** 18
 
 | Repository | Merged PRs |
 |---|---:|
 | [openrewrite/rewrite](#openrewriterewrite) | 28 |
-| [openrewrite/rewrite-testing-frameworks](#openrewriterewrite-testing-frameworks) | 23 |
+| [openrewrite/rewrite-testing-frameworks](#openrewriterewrite-testing-frameworks) | 24 |
 | [openrewrite/rewrite-jackson](#openrewriterewrite-jackson) | 19 |
 | [openrewrite/rewrite-migrate-java](#openrewriterewrite-migrate-java) | 14 |
 | [openrewrite/rewrite-apache](#openrewriterewrite-apache) | 10 |
 | [openrewrite/rewrite-maven-plugin](#openrewriterewrite-maven-plugin) | 9 |
 | [openrewrite/rewrite-logging-frameworks](#openrewriterewrite-logging-frameworks) | 8 |
 | [openrewrite/rewrite-netty](#openrewriterewrite-netty) | 5 |
+| [openrewrite/rewrite-spring](#openrewriterewrite-spring) | 4 |
 | [openrewrite/rewrite-github-actions](#openrewriterewrite-github-actions) | 3 |
-| [openrewrite/rewrite-spring](#openrewriterewrite-spring) | 3 |
 | [openrewrite/rewrite-docs](#openrewriterewrite-docs) | 2 |
 | [openrewrite/rewrite-migrate-gradle](#openrewriterewrite-migrate-gradle) | 2 |
 | [openrewrite/rewrite-gradle-plugin](#openrewriterewrite-gradle-plugin) | 1 |
@@ -67,6 +67,7 @@ _Generated 2026-12-01 from the GitHub search API._
 
 | Merged | PR | Title |
 |---|---|---|
+| 2026-12-02 | [#1365](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1365) | Add RemoveRedundantInlineMockMaker recipe |
 | 2026-12-01 | [#1364](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1364) | Add Mockito StaticImports recipe |
 | 2026-12-01 | [#1362](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1362) | Add AwaitilityUseUntilThrown recipe |
 | 2026-11-26 | [#1354](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1354) | Add AwaitilityBestPractices recipe |
@@ -186,6 +187,15 @@ _Generated 2026-12-01 from the GitHub search API._
 | 2025-06-19 | [#3](https://github.com/openrewrite/rewrite-netty/pull/3) | update README |
 | 2025-06-16 | [#1](https://github.com/openrewrite/rewrite-netty/pull/1) | netty 4.2 recipe |
 
+## openrewrite/rewrite-spring
+
+| Merged | PR | Title |
+|---|---|---|
+| 2026-12-02 | [#1338](https://github.com/openrewrite/rewrite-spring/pull/1338) | Test `@MockBean` and `@SpyBean` migration through `UpgradeSpringBoot_4_0` |
+| 2026-11-27 | [#1336](https://github.com/openrewrite/rewrite-spring/pull/1336) | Add Spring Boot versions to recipes table in README |
+| 2024-11-26 | [#641](https://github.com/openrewrite/rewrite-spring/pull/641) | fix test dontEnableVirtualThreadsIfDisabled |
+| 2021-05-29 | [#73](https://github.com/openrewrite/rewrite-spring/pull/73) | gradle 7.0.2 |
+
 ## openrewrite/rewrite-github-actions
 
 | Merged | PR | Title |
@@ -193,14 +203,6 @@ _Generated 2026-12-01 from the GitHub search API._
 | 2024-04-13 | [#98](https://github.com/openrewrite/rewrite-github-actions/pull/98) | enhance unit test for SetupJavaUpgradeJavaVersion |
 | 2024-04-13 | [#99](https://github.com/openrewrite/rewrite-github-actions/pull/99) | support setup-java v4 |
 | 2022-03-29 | [#16](https://github.com/openrewrite/rewrite-github-actions/pull/16) | support setup-java v2 and v3 |
-
-## openrewrite/rewrite-spring
-
-| Merged | PR | Title |
-|---|---|---|
-| 2026-11-27 | [#1336](https://github.com/openrewrite/rewrite-spring/pull/1336) | Add Spring Boot versions to recipes table in README |
-| 2024-11-26 | [#641](https://github.com/openrewrite/rewrite-spring/pull/641) | fix test dontEnableVirtualThreadsIfDisabled |
-| 2021-05-29 | [#73](https://github.com/openrewrite/rewrite-spring/pull/73) | gradle 7.0.2 |
 
 ## openrewrite/rewrite-docs
 
