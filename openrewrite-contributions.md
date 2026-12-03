@@ -6,14 +6,14 @@ _Generated 2026-12-03 from the GitHub search API._
 
 ## Summary
 
-- **Merged pull requests:** 134
+- **Merged pull requests:** 135
 - **Repositories:** 18
 
 | Repository | Merged PRs |
 |---|---:|
 | [openrewrite/rewrite](#openrewriterewrite) | 28 |
 | [openrewrite/rewrite-testing-frameworks](#openrewriterewrite-testing-frameworks) | 24 |
-| [openrewrite/rewrite-jackson](#openrewriterewrite-jackson) | 19 |
+| [openrewrite/rewrite-jackson](#openrewriterewrite-jackson) | 20 |
 | [openrewrite/rewrite-migrate-java](#openrewriterewrite-migrate-java) | 14 |
 | [openrewrite/rewrite-apache](#openrewriterewrite-apache) | 10 |
 | [openrewrite/rewrite-maven-plugin](#openrewriterewrite-maven-plugin) | 9 |
@@ -96,6 +96,7 @@ _Generated 2026-12-03 from the GitHub search API._
 
 | Merged | PR | Title |
 |---|---|---|
+| 2026-12-03 | [#224](https://github.com/openrewrite/rewrite-jackson/pull/224) | Rename the misspelled MissingInjectableValueExcepion to the Jackson 3.1 name |
 | 2026-10-19 | [#180](https://github.com/openrewrite/rewrite-jackson/pull/180) | Upgrade jackson-annotations to 2.22 |
 | 2026-01-19 | [#78](https://github.com/openrewrite/rewrite-jackson/pull/78) | Upgrade `jackson-annotations` to `2.21 |
 | 2025-11-17 | [#48](https://github.com/openrewrite/rewrite-jackson/pull/48) | cleanup UpgradeJackson_2_3Test |
