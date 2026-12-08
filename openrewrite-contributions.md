@@ -6,7 +6,7 @@ _Generated 2026-12-08 from the GitHub search API._
 
 ## Summary
 
-- **Merged pull requests:** 136
+- **Merged pull requests:** 137
 - **Repositories:** 18
 
 | Repository | Merged PRs |
@@ -23,12 +23,12 @@ _Generated 2026-12-08 from the GitHub search API._
 | [openrewrite/rewrite-github-actions](#openrewriterewrite-github-actions) | 3 |
 | [openrewrite/rewrite-docs](#openrewriterewrite-docs) | 2 |
 | [openrewrite/rewrite-migrate-gradle](#openrewriterewrite-migrate-gradle) | 2 |
+| [openrewrite/rewrite-static-analysis](#openrewriterewrite-static-analysis) | 2 |
 | [openrewrite/rewrite-gradle-plugin](#openrewriterewrite-gradle-plugin) | 1 |
 | [openrewrite/rewrite-java-8](#openrewriterewrite-java-8) | 1 |
 | [openrewrite/rewrite-jenkins](#openrewriterewrite-jenkins) | 1 |
 | [openrewrite/rewrite-pmd](#openrewriterewrite-pmd) | 1 |
 | [openrewrite/rewrite-recipe-bom](#openrewriterewrite-recipe-bom) | 1 |
-| [openrewrite/rewrite-static-analysis](#openrewriterewrite-static-analysis) | 1 |
 
 ## openrewrite/rewrite
 
@@ -220,6 +220,13 @@ _Generated 2026-12-08 from the GitHub search API._
 | 2026-12-01 | [#66](https://github.com/openrewrite/rewrite-migrate-gradle/pull/66) | Add FindZipToAndUnzipTo to the Gradle upgrade blockers |
 | 2026-11-29 | [#65](https://github.com/openrewrite/rewrite-migrate-gradle/pull/65) | Add RemoveDuplicatePlugins and a whole-build GradleBestPracticesTest |
 
+## openrewrite/rewrite-static-analysis
+
+| Merged | PR | Title |
+|---|---|---|
+| 2026-12-08 | [#1295](https://github.com/openrewrite/rewrite-static-analysis/pull/1295) | Remove JavaApiBestPractices composite |
+| 2026-09-17 | [#1046](https://github.com/openrewrite/rewrite-static-analysis/pull/1046) | Add UnnecessaryFinalInTryWithResources |
+
 ## openrewrite/rewrite-gradle-plugin
 
 | Merged | PR | Title |
@@ -249,9 +256,3 @@ _Generated 2026-12-08 from the GitHub search API._
 | Merged | PR | Title |
 |---|---|---|
 | 2025-05-13 | [#39](https://github.com/openrewrite/rewrite-recipe-bom/pull/39) | add rewrite-jackson |
-
-## openrewrite/rewrite-static-analysis
-
-| Merged | PR | Title |
-|---|---|---|
-| 2026-09-17 | [#1046](https://github.com/openrewrite/rewrite-static-analysis/pull/1046) | Add UnnecessaryFinalInTryWithResources |
