@@ -2,11 +2,11 @@
 
 Merged pull requests authored by [@sullis](https://github.com/sullis) across the [openrewrite](https://github.com/openrewrite) organization.
 
-_Generated 2026-12-03 from the GitHub search API._
+_Generated 2026-12-08 from the GitHub search API._
 
 ## Summary
 
-- **Merged pull requests:** 135
+- **Merged pull requests:** 136
 - **Repositories:** 18
 
 | Repository | Merged PRs |
@@ -15,7 +15,7 @@ _Generated 2026-12-03 from the GitHub search API._
 | [openrewrite/rewrite-testing-frameworks](#openrewriterewrite-testing-frameworks) | 24 |
 | [openrewrite/rewrite-jackson](#openrewriterewrite-jackson) | 20 |
 | [openrewrite/rewrite-migrate-java](#openrewriterewrite-migrate-java) | 14 |
-| [openrewrite/rewrite-apache](#openrewriterewrite-apache) | 10 |
+| [openrewrite/rewrite-apache](#openrewriterewrite-apache) | 11 |
 | [openrewrite/rewrite-maven-plugin](#openrewriterewrite-maven-plugin) | 9 |
 | [openrewrite/rewrite-logging-frameworks](#openrewriterewrite-logging-frameworks) | 8 |
 | [openrewrite/rewrite-netty](#openrewriterewrite-netty) | 5 |
@@ -140,6 +140,7 @@ _Generated 2026-12-03 from the GitHub search API._
 
 | Merged | PR | Title |
 |---|---|---|
+| 2026-12-07 | [#214](https://github.com/openrewrite/rewrite-apache/pull/214) | Add UpgradeApachePoi_6 recipe |
 | 2026-11-27 | [#204](https://github.com/openrewrite/rewrite-apache/pull/204) | Improve test coverage and assertions for UpgradeApacheHttpClient_5 |
 | 2026-10-12 | [#153](https://github.com/openrewrite/rewrite-apache/pull/153) | Upgrade HttpClient 5 migration target to 5.6.x |
 | 2026-08-12 | [#144](https://github.com/openrewrite/rewrite-apache/pull/144) | Add `ApacheBestPractices` and `ApacheCommonsBestPractices` recipes |
