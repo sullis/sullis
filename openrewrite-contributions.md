@@ -2,17 +2,17 @@
 
 Merged pull requests authored by [@sullis](https://github.com/sullis) across the [openrewrite](https://github.com/openrewrite) organization.
 
-_Generated 2026-12-10 from the GitHub search API._
+_Generated 2026-12-15 from the GitHub search API._
 
 ## Summary
 
-- **Merged pull requests:** 138
+- **Merged pull requests:** 139
 - **Repositories:** 18
 
 | Repository | Merged PRs |
 |---|---:|
 | [openrewrite/rewrite](#openrewriterewrite) | 28 |
-| [openrewrite/rewrite-testing-frameworks](#openrewriterewrite-testing-frameworks) | 25 |
+| [openrewrite/rewrite-testing-frameworks](#openrewriterewrite-testing-frameworks) | 26 |
 | [openrewrite/rewrite-jackson](#openrewriterewrite-jackson) | 20 |
 | [openrewrite/rewrite-migrate-java](#openrewriterewrite-migrate-java) | 14 |
 | [openrewrite/rewrite-apache](#openrewriterewrite-apache) | 11 |
@@ -67,6 +67,7 @@ _Generated 2026-12-10 from the GitHub search API._
 
 | Merged | PR | Title |
 |---|---|---|
+| 2026-12-14 | [#1395](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1395) | Add missing Testcontainers 2.x class moves and migration tests |
 | 2026-12-10 | [#1384](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1384) | Map Hamcrest `equalToIgnoringWhiteSpace` to AssertJ `isEqualToNormalizingWhitespace` |
 | 2026-12-02 | [#1365](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1365) | Add RemoveRedundantInlineMockMaker recipe |
 | 2026-12-01 | [#1364](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1364) | Add Mockito StaticImports recipe |
