@@ -37,13 +37,10 @@ jq -r \
     --arg author "$AUTHOR" \
     --arg org "$ORG" \
     --arg today "$TODAY" '
-    # GitHub heading anchor: lowercase, drop punctuation, spaces to hyphens.
-    def anchor: ascii_downcase | gsub("[^a-z0-9 _-]"; "") | gsub(" "; "-");
     def esc: gsub("\\|"; "\\|");
 
-    group_by(.repository.nameWithOwner)
-    | sort_by(-length, .[0].repository.nameWithOwner) as $repos
-    | ($repos | map(length) | add // 0) as $total
+    sort_by(.closedAt) | reverse as $prs
+    | ($prs | map(.repository.nameWithOwner) | unique | length) as $repos
     | [
         "# My \($org) Contributions",
         "",
@@ -51,24 +48,13 @@ jq -r \
         "",
         "_Generated \($today) from the GitHub search API._",
         "",
-        "## Summary",
+        "- **Merged pull requests:** \($prs | length)",
+        "- **Repositories:** \($repos)",
         "",
-        "- **Merged pull requests:** \($total)",
-        "- **Repositories:** \($repos | length)",
-        "",
-        "| Repository | Merged PRs |",
-        "|---|---:|",
-        ($repos[] | .[0].repository.nameWithOwner as $r
-            | "| [\($r)](#\($r | anchor)) | \(length) |"),
-        ($repos[] | (
-            "",
-            "## \(.[0].repository.nameWithOwner)",
-            "",
-            "| Merged | PR | Title |",
-            "|---|---|---|",
-            (sort_by(.closedAt) | reverse | .[]
-                | "| \(.closedAt[0:10]) | [#\(.number)](\(.url)) | \(.title | esc) |")
-        ))
+        "| Merged | Repository | PR | Title |",
+        "|---|---|---|---|",
+        ($prs[]
+            | "| \(.closedAt[0:10]) | [\(.repository.nameWithOwner)](https://github.com/\(.repository.nameWithOwner)) | [#\(.number)](\(.url)) | \(.title | esc) |")
       ]
     | .[]
 ' > "$OUTPUT"
