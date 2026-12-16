@@ -4,11 +4,12 @@ Merged pull requests authored by [@sullis](https://github.com/sullis) across the
 
 _Generated 2026-12-16 from the GitHub search API._
 
-- **Merged pull requests:** 141
+- **Merged pull requests:** 142
 - **Repositories:** 18
 
 | Merged | Repository | PR | Title |
 |---|---|---|---|
+| 2026-12-16 | [openrewrite/rewrite-testing-frameworks](https://github.com/openrewrite/rewrite-testing-frameworks) | [#1398](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1398) | Upgrade WireMock 4 migration to 4.0.0-beta.45 |
 | 2026-12-16 | [openrewrite/rewrite-apache](https://github.com/openrewrite/rewrite-apache) | [#223](https://github.com/openrewrite/rewrite-apache/pull/223) | Include Commons CSV 1.14 upgrade in ApacheCommonsBestPractices |
 | 2026-12-16 | [openrewrite/rewrite-apache](https://github.com/openrewrite/rewrite-apache) | [#222](https://github.com/openrewrite/rewrite-apache/pull/222) | Add Apache Commons CSV 1.14 migration recipe |
 | 2026-12-14 | [openrewrite/rewrite-testing-frameworks](https://github.com/openrewrite/rewrite-testing-frameworks) | [#1395](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1395) | Add missing Testcontainers 2.x class moves and migration tests |
