@@ -6,7 +6,7 @@ _Generated 2026-12-16 from the GitHub search API._
 
 ## Summary
 
-- **Merged pull requests:** 140
+- **Merged pull requests:** 141
 - **Repositories:** 18
 
 | Repository | Merged PRs |
@@ -15,7 +15,7 @@ _Generated 2026-12-16 from the GitHub search API._
 | [openrewrite/rewrite-testing-frameworks](#openrewriterewrite-testing-frameworks) | 26 |
 | [openrewrite/rewrite-jackson](#openrewriterewrite-jackson) | 20 |
 | [openrewrite/rewrite-migrate-java](#openrewriterewrite-migrate-java) | 14 |
-| [openrewrite/rewrite-apache](#openrewriterewrite-apache) | 12 |
+| [openrewrite/rewrite-apache](#openrewriterewrite-apache) | 13 |
 | [openrewrite/rewrite-maven-plugin](#openrewriterewrite-maven-plugin) | 9 |
 | [openrewrite/rewrite-logging-frameworks](#openrewriterewrite-logging-frameworks) | 8 |
 | [openrewrite/rewrite-netty](#openrewriterewrite-netty) | 5 |
@@ -142,6 +142,7 @@ _Generated 2026-12-16 from the GitHub search API._
 
 | Merged | PR | Title |
 |---|---|---|
+| 2026-12-16 | [#223](https://github.com/openrewrite/rewrite-apache/pull/223) | Include Commons CSV 1.14 upgrade in ApacheCommonsBestPractices |
 | 2026-12-16 | [#222](https://github.com/openrewrite/rewrite-apache/pull/222) | Add Apache Commons CSV 1.14 migration recipe |
 | 2026-12-07 | [#214](https://github.com/openrewrite/rewrite-apache/pull/214) | Add UpgradeApachePoi_6 recipe |
 | 2026-11-27 | [#204](https://github.com/openrewrite/rewrite-apache/pull/204) | Improve test coverage and assertions for UpgradeApacheHttpClient_5 |
