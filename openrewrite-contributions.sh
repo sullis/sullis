@@ -51,6 +51,11 @@ jq -r \
         "- **Merged pull requests:** \($prs | length)",
         "- **Repositories:** \($repos)",
         "",
+        "| Year | Merged PRs |",
+        "|---|---|",
+        ($prs | group_by(.closedAt[0:4]) | reverse[]
+            | "| \(.[0].closedAt[0:4]) | \(length) |"),
+        "",
         "| Merged | Repository | PR | Title |",
         "|---|---|---|---|",
         ($prs[]

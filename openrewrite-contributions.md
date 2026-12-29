@@ -2,10 +2,20 @@
 
 Merged pull requests authored by [@sullis](https://github.com/sullis) across the [openrewrite](https://github.com/openrewrite) organization.
 
-_Generated 2026-12-21 from the GitHub search API._
+_Generated 2026-12-28 from the GitHub search API._
 
 - **Merged pull requests:** 143
 - **Repositories:** 18
+
+| Year | Merged PRs |
+|---|---|
+| 2026 | 60 |
+| 2025 | 32 |
+| 2024 | 19 |
+| 2023 | 5 |
+| 2022 | 14 |
+| 2021 | 3 |
+| 2020 | 10 |
 
 | Merged | Repository | PR | Title |
 |---|---|---|---|
