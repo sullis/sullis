@@ -2,14 +2,14 @@
 
 Merged pull requests authored by [@sullis](https://github.com/sullis) across the [openrewrite](https://github.com/openrewrite) organization.
 
-_Generated 2026-12-28 from the GitHub search API._
+_Generated 2026-12-29 from the GitHub search API._
 
-- **Merged pull requests:** 143
+- **Merged pull requests:** 144
 - **Repositories:** 18
 
 | Year | Merged PRs |
 |---|---|
-| 2026 | 60 |
+| 2026 | 61 |
 | 2025 | 32 |
 | 2024 | 19 |
 | 2023 | 5 |
@@ -19,6 +19,7 @@ _Generated 2026-12-28 from the GitHub search API._
 
 | Merged | Repository | PR | Title |
 |---|---|---|---|
+| 2026-12-29 | [openrewrite/rewrite-testing-frameworks](https://github.com/openrewrite/rewrite-testing-frameworks) | [#1413](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1413) | Simplify AssertJ equality assertions that carry a description |
 | 2026-12-21 | [openrewrite/rewrite-apache](https://github.com/openrewrite/rewrite-apache) | [#225](https://github.com/openrewrite/rewrite-apache/pull/225) | Add DataStax to Apache Cassandra Java driver migration recipe |
 | 2026-12-16 | [openrewrite/rewrite-testing-frameworks](https://github.com/openrewrite/rewrite-testing-frameworks) | [#1398](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1398) | Upgrade WireMock 4 migration to 4.0.0-beta.45 |
 | 2026-12-16 | [openrewrite/rewrite-apache](https://github.com/openrewrite/rewrite-apache) | [#223](https://github.com/openrewrite/rewrite-apache/pull/223) | Include Commons CSV 1.14 upgrade in ApacheCommonsBestPractices |
