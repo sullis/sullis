@@ -2,14 +2,14 @@
 
 Merged pull requests authored by [@sullis](https://github.com/sullis) across the [openrewrite](https://github.com/openrewrite) organization.
 
-_Generated 2026-12-31 from the GitHub search API._
+_Generated 2027-01-01 from the GitHub search API._
 
-- **Merged pull requests:** 152
+- **Merged pull requests:** 153
 - **Repositories:** 18
 
 | Year | Merged PRs |
 |---|---|
-| 2026 | 69 |
+| 2026 | 70 |
 | 2025 | 32 |
 | 2024 | 19 |
 | 2023 | 5 |
@@ -19,6 +19,7 @@ _Generated 2026-12-31 from the GitHub search API._
 
 | Merged | Repository | PR | Title |
 |---|---|---|---|
+| 2026-12-31 | [openrewrite/rewrite-jackson](https://github.com/openrewrite/rewrite-jackson) | [#246](https://github.com/openrewrite/rewrite-jackson/pull/246) | Add a Jackson 3 migration that keeps the Jackson 2 defaults |
 | 2026-12-31 | [openrewrite/rewrite-testing-frameworks](https://github.com/openrewrite/rewrite-testing-frameworks) | [#1415](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1415) | Fix hidden `assertThat` and eager details in JavaAssertToAssertJ |
 | 2026-12-31 | [openrewrite/rewrite-logging-frameworks](https://github.com/openrewrite/rewrite-logging-frameworks) | [#367](https://github.com/openrewrite/rewrite-logging-frameworks/pull/367) | Keep extra log arguments in Slf4jLogShouldBeConstant |
 | 2026-12-31 | [openrewrite/rewrite-apache](https://github.com/openrewrite/rewrite-apache) | [#258](https://github.com/openrewrite/rewrite-apache/pull/258) | Migrate the DataStax Enterprise Java driver 2.x to the Apache Cassandra driver |
